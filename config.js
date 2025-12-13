@@ -1,0 +1,4 @@
+module.exports = {
+  JWT_SECRET: 'your-secret-key-change-this-in-production',
+  JWT_EXPIRES_IN: '24h'
+};
